@@ -1,0 +1,37 @@
+# Version control
+.git
+.gitignore
+.github
+
+# Virtual environment
+.venv
+venv
+ENV
+env
+
+# Python build & cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Local databases and vector files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+vector_store/
+data/memory_cache_*.json
+
+# Logs and user uploaded files
+logs/
+data/uploads/
+data/uploaded.pdf
+
+# Environment settings
+.env
+
+# Agent configs
+.agents/
+C:/Users/LENOVO/.gemini/
